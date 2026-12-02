@@ -1,752 +1,5 @@
 [
   {
-    "title": "SAVIOR：用于 OCR 表示的视觉语言模型的样本高效适应",
-    "url": "https://huggingface.co/papers/2611.27319",
-    "time": 1795494427158,
-    "score": 5,
-    "summary": "光学字符识别 (OCR) 管道和视觉语言模型在标准 OCR 和文档上表现出高精度。",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "朴茨茅斯郡表示，朴茨茅斯站点可能有 18 栋数据中心建筑 - ExchangeMonitor",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORW00WTY3M3lpY05ndUI3bEdCNl9nbDRDUGxaYU8yYlpkSzc2ckpnM29UM25uYklzLUVYelZxY3o4b25NY1lPRUVDY2tfNi1PZ1F3MDFoXzdpTEhpVlpJT3BRaWlDVkFxY3QyVk52SHVwaFZDNEhvZWQ4NzEwYjdRZU5BTWY3VE5KajI2WU5kbURXOVYxTEEtYzcxTUZpZW10b3c?oc=5",
-    "time": 1795494427158,
-    "score": 5,
-    "summary": "Portsmouth Site could have 18 buildings for data center, county says ExchangeMon...",
-    "source": "基建·能源",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Self-WSP：语言模型可以通过权重空间编程自我改进吗？",
-    "url": "https://huggingface.co/papers/2611.28833",
-    "time": 1795494427158,
-    "score": 5,
-    "summary": "前沿语言模型现在可以像代码一样读取和编辑神经网络的权重，从而改善小...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "WeightCode：通过权重空间编程将新功能安装到神经网络中",
-    "url": "https://huggingface.co/papers/2611.25476",
-    "time": 1795494427158,
-    "score": 5,
-    "summary": "神经网络在其权重中编码学习能力，但通过明确的任务知识扩展这些能力......",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "看到不可见的事物：视觉语言模型如何读取、预测和追踪无线电场",
-    "url": "https://huggingface.co/papers/2611.28123",
-    "time": 1795494427158,
-    "score": 5,
-    "summary": "在物理世界中进行操作需要超出相机直接捕捉范围的推理。在城市中，无线电信号...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "纽约禁止汽车订阅费和购后费",
-    "url": "https://wgna.com/car-bill-extra-fees/",
-    "time": 1795494427158,
-    "score": 4,
-    "summary": "42 points · 7 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "GameAnything：从任何灵感到可玩的游戏世界",
-    "url": "https://huggingface.co/papers/2611.29238",
-    "time": 1795494427158,
-    "score": 4,
-    "summary": "人工智能驱动的游戏开发有潜力将不同的人类灵感转化为互动体验。如何...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Plan4D：生成式可规划 4D 世界",
-    "url": "https://huggingface.co/papers/2611.26516",
-    "time": 1795494427158,
-    "score": 4,
-    "summary": "大多数用于未来预测的世界模型都会优先考虑生成视频的审美质量，但仅提供较弱的物理效果...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Stalwart 现在是 Microsoft Exchange 的直接替代品",
-    "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "295 points · 141 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "斯派克利",
-    "url": "https://www.producthunt.com/products/spikely",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "雪地",
-    "url": "https://www.producthunt.com/products/snowly-2",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "分枝",
-    "url": "https://www.producthunt.com/products/branchery",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "寻找顶级暗物质候选者",
-    "url": "https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "30 points · 6 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "废品回收场无人机地图",
-    "url": "https://salvageyarddrone.wordpress.com/",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "5 points · 0 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "GPUI 正在获得自己的存储库",
-    "url": "https://github.com/zed-industries/gpui",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "182 points · 63 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Bored.com：无聊时可以探索的有趣、有趣且很酷的网站",
-    "url": "https://www.bored.com/",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "160 points · 34 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "workbuddy可以操控电脑！真的太省心了，AI博主利器啊",
-    "url": "https://juejin.cn/post/7710647322555760691",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "",
-    "source": "掘金·AI",
-    "region": "🇨🇳"
-  },
-  {
-    "title": "AI 读不懂你的代码怎么办：用高价值注释消除曲解、过度优化与上下文膨胀",
-    "url": "https://juejin.cn/post/7709386928819241010",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "",
-    "source": "掘金·AI",
-    "region": "🇨🇳"
-  },
-  {
-    "title": "2024 年 20 世纪 30 年代照片如何通过有线传输",
-    "url": "https://kottke.org/24/03/how-photos-were-transmitted-by-wire-in-the-1930s",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "24 points · 2 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "让一台愚蠢的电视足够聪明",
-    "url": "https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "10 points · 2 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "潜在内省：法学硕士可以检测先验概念注入",
-    "url": "https://arxiv.org/abs/2602.20031",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "42 points · 2 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "FigmaMCP",
-    "url": "https://www.producthunt.com/products/figmamcp",
-    "time": 1795494427158,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "用 Seedance 2.5 Flash 实现1分钟AI短剧，满足孩子的超级英雄对战梦",
-    "url": "https://juejin.cn/post/7710180572464758838",
-    "time": 1795547204724,
-    "score": 303,
-    "summary": "",
-    "source": "掘金·AI",
-    "region": "🇨🇳"
-  },
-  {
-    "title": "OpenAI 透露他们在 Anthropic 之前解决了 VP ≠ VNP",
-    "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
-    "time": 1795547204724,
-    "score": 209,
-    "summary": "7 points · 0 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "由于人工智能贸易面临压力，英伟达、AMD、博通领衔芯片股走低 - 雅虎财经",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZlFHMUxxYkptX1RuUVVSbmwzSTJzY1R3N0VHQnBxakF2TzQwY1lheWFLSVhlSkY5TnJlaVBlZlpMTFo3Sml1M1ZEQnZ5VHZYekVpRHV0YTk3UnNvbUZzVzA1S201NkdCSjRvc0c4NXNtSkFBSFZTYUg0U1dlXzJsMXFrbUFQYm1DN1dHYW00eUR0Mjl2YlBRb3ZTams1ekNlNlBVaFpoaEx6d19mNVlyMmRuanM1Z1JQbmFBdGo0Nm02N2VLZGVBSHA3N0E?oc=5",
-    "time": 1795547204724,
-    "score": 116,
-    "summary": "Nvidia, AMD, Broadcom lead chip stocks lower as AI trade comes under pressure Ya...",
-    "source": "基建·芯片",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "随着芯片股下滑，英伟达、AMD 和美光引领人工智能抛售 - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmtuRE9oOFdNMGlfbVhkakNFMkIyMXF6VEJXNEt4dUpCeDR1UlZERmhjdEtJX01nZFN4ejd5SmJGQmVhV0NYYWFkaWtuWTdRckRDMWZSOW1ZSllpUWlfUWJYRGtZVEJjS05pZ0hkaENGb3AwWE5Pdy12WXo2aWlja29RTUNYSERTRTRFX1hhSkxPTUkwZF9DV3UyaFlDMzRSY3FlRk0xTnJTSm9vRmc2MGJVMHNxZlE0RGc?oc=5",
-    "time": 1795547204724,
-    "score": 116,
-    "summary": "Nvidia, AMD and Micron Lead AI Selloff as Chip Stocks Slide TradingView",
-    "source": "基建·芯片",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "随着黄仁勋复出集会降温，NVIDIA 和英特尔股价下跌 6%； AMD 下跌 5% - 24/7 华尔街",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVUl5NUF2SVhIWHQ5bEZMaG1JaVBncmJ4Y1pWOC1Rb1d1dl9lNjZDeUNaUmdCM09FN2RvbDZSVmJqZk80TFdneGxEMWFicW5CcHRWQXUtZmFYaV9DcGJ3azhLNFJMRmV6cVo4UkRuZXdyMldHcEQwT2FpYmUzRHU0TWFHX1Y1QmhVY0c1emxtcS1ueE9OYTBJOGxlcFRWVVhrb0lLNXJ3VFNrTDNpX3h3eWJldS1TaFI4?oc=5",
-    "time": 1795547204724,
-    "score": 115,
-    "summary": "NVIDIA and Intel Slide 6% as Jensen Huang Comeback Rally Cools; AMD Drops 5% 24/...",
-    "source": "基建·芯片",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "在英伟达推动的反弹之后，人工智能和芯片股大幅回落 (NVDA:NASDAQ) - Seeking Alpha",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQVYwRms3V3E3Q0RiNmJTWFdvemZiV29hOXRzcUV3WmJTOUxLMXM4UDNvMFdoMXFmak5ZRmk2allfWmotT2lPMlMzLUxvSnRmcE1qRVltbFpCMGNuMmNwb0JLWXgzbXo5VXNSTFllNURudS1oZ0FlcE1TeG1pRWFqNUtLTnJJVkJoNzc3dVIzVmVSWms4eDJLOEsyNE5Vb21UNkFOYnBuRTA?oc=5",
-    "time": 1795547204724,
-    "score": 111,
-    "summary": "AI and chip stocks pull back sharply following Nvidia-driven rally (NVDA:NASDAQ)...",
-    "source": "基建·芯片",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "随着英伟达股价飙升，从燃料电池到铀等人工智能能源股纷纷反弹 - 投资者商业日报",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNkZvSFFOWTB1dnlfck9uNzhnLTgwWi1HZWZlRmtoNTN1ZjFzRVFhOV9LaW9KR3Jma2xXUEI0SWVtMVdXR1NiYUJvQ0FfMnNhM05ZN0FqWm5rWlFSMkZKNmk5aUE1LUVyc2NiUC03c0lrZlZvYlF3Z2JjSllHRG1PZ2JSM1ZhYkx2MG1LNENIU1kzVURqNDJsOFpn?oc=5",
-    "time": 1795547204724,
-    "score": 111,
-    "summary": "AI Energy Stocks, From Fuel Cells To Uranium, Rebound As Nvidia Soars Investor's...",
-    "source": "基建·能源",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "中美人工智能竞赛的意义远不止英伟达 - Council on Diplomat",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbE41UDN1SmJWZFNwYi02LWJ0dS13YXhOTUV1eGo3SFlPb1dmUEtrQm9ySzQ2Z054ZnpBVDF3YnNSbmJNY0ZiTGM3U0FkZnBZVXZpRDU0dVA2NGVGcjBLR1BFSkxpUDRWQUt4MGNVbXNoZGRlcGtRRE9nUnJDOVozQlBZRXVIeUF2?oc=5",
-    "time": 1795547204724,
-    "score": 106,
-    "summary": "The U.S.-China AI Race Is About Much More than Nvidia Council on Foreign Relatio...",
-    "source": "基建·芯片",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "七家中国 AI 公司被控「蒸馏」Claude：模型蒸馏的原理、攻防与争议全解（附一手资料截图）",
-    "url": "https://juejin.cn/post/7710853195052990499",
-    "time": 1795547204724,
-    "score": 104,
-    "summary": "",
-    "source": "掘金·AI",
-    "region": "🇨🇳"
-  },
-  {
-    "title": "马克斯·泰格马克声称，人类员工公开谈论“接管世界”",
-    "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
-    "time": 1795547204724,
-    "score": 104,
-    "summary": "152 points · 79 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "克劳德·希普",
-    "url": "https://www.producthunt.com/products/claude-code",
-    "time": 1795547204724,
-    "score": 103,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Gemini 4 Neon+Antigravity，干活真猛啊。",
-    "url": "https://juejin.cn/post/7710893312785465387",
-    "time": 1795547204724,
-    "score": 102,
-    "summary": "",
-    "source": "掘金·AI",
-    "region": "🇨🇳"
-  },
-  {
-    "title": "Lucid Gravity Robotaxis 刚刚向商业发布迈出了重要一步 - InsideEVs",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2NmdnV3UzVGajFUTDNmMmRUa3haaTJQUGpSTTRHZV9Fd0NsOWxNTERtZXdwc0h1bEotbS1YZTdaTUdFanVHSnFkMU1uM3o2Yi1hU3E5dzBWNmFXYmVyNXhCaW9qYVZBa3pNNzFwdE9uRjdFZGxRT2RPbmZUZEVqS2RUZw?oc=5",
-    "time": 1795547204724,
-    "score": 30,
-    "summary": "",
-    "source": "汽车·EV",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Uber 和 Nuro 在 2027 年推出之前开始对 Lucid 机器人出租车进行无人驾驶测试 - 雅虎财经",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQk1FcXQyRE5Xb2tmZy05N0pZZDd4d001bXplaG4xMXBnb2loWXFzWFJhcUxPUEhDVzB3SXNnbmJNQTk4UGN5UDV1Vm5wdnliVERIZXFyMVp4Q3pUd2lLZGNxWjR0eWxfOHNKcmdnaVlJNlo3M3VPMVF6Z1h1ZUg5amtlNkpONm5LaVFvZzhmTjgyRlhvb0dyQzlxeWZtTEE?oc=5",
-    "time": 1795547204724,
-    "score": 25,
-    "summary": "",
-    "source": "汽车·EV",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "国家安全推动全球核能复兴 - ETF 数据库",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNekRTNXhYal91VmRpNUZwaERqaVBSNV9tQnFwOHYwVXBhQWxnSmV4UEZaVUh5MXhQejlkckZTbEJoYlM3ZVBWZlR1dTRycHl6V042Z3hOZzE3TnFaV0tmVFF0NlVWZk1xRWxLcGNWT3lNVzJGcmpKUGNHYWFWZm9MUjg4R2FVZThnanJzbldFME41Z2ZGdS1pQ3dIclktRE8yMWc?oc=5",
-    "time": 1795547204724,
-    "score": 20,
-    "summary": "Global Nuclear Energy Revival Driven by National Security ETF Database",
-    "source": "基建·能源",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "再次挑战特斯拉：Lucid 及其合作伙伴开始无人驾驶机器人出租车测试。 - 巴伦周刊",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUdTWEpra1Rqc1o3R0RMRkxiNEJFSHZqdVVLMkhZbHQzOVoxUUR0QmxSTkpfVlExR3J5X1U1RFY2bnFHUFUwVElqcGRsYTNvY2VjTFlWY2p5TWstTWV4S1dnRjVQNXlrWHZFVXA5VXhsbWp5NF9UUWdnZUtPMy1odUt4S3Z1aWV6TVVtbGd3?oc=5",
-    "time": 1795547204724,
-    "score": 16,
-    "summary": "",
-    "source": "汽车·EV",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Nuro 从旧金山湾区的 Lucid Gravity Uber 机器人出租车中撤回安全驾驶员 - Electrek",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGtPYXpOaFUyNGtLWHZ1aF9ORFR6ZFhjeDNRSHhVQ2JQUmF3aHpQZUpKM2RjaDRtU1VUVEdTLW1XZDNRbFJfUWRzV0c2VmJHY0xzcVlfaE5rR3FkNXU2aHZMSGp4b2xQYXZudHFpVzZ5b2MwUktaNnJMZ3BOMV9hQVV3cUZ6bVVfVjdHV3ZheTdLaWhPenQ0?oc=5",
-    "time": 1795547204724,
-    "score": 15,
-    "summary": "",
-    "source": "汽车·EV",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Lucid Gravity 机器人出租车与 Nuro Autonomy 开始在湾区街道上为 Uber 进行无人驾驶测试 - TechEBlog -",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ0Yzd0VWMnNzRlYtSzNDeXU2S0drNmVVd1VMelh2bERpRWNVem9sUHBtdTlEUjNNa1dOLXRrZG9kS0syYkJ6Mml4UzkzbjlsaDVsYXFoTGVvU25FYkY1QUQtc3Z1SWlFZVJrcWVBUXo1NFJGS29FdGx2SjdvUUFtMU1WTXlaUQ?oc=5",
-    "time": 1795547204724,
-    "score": 15,
-    "summary": "",
-    "source": "汽车·EV",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "马斯克表示，同等票价下，Cyber​​cab 将击败竞争对手的机器人出租车 - EVXL.co",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGNlJwQU44VFZGWDdsOG5WcTRKRHNvaUpMWWRNUnFRd2lJR1hMRVd3V3lfb1VuNnRJRmJXQi1kWFRlOW01T3l4WXBMZFNZVVhuOVJrSXJqa3p2ZzZUM3Jtc0s5OWN1MGNFY0hIcGZPWnlhREQ1bWl3ZmdYS0Q?oc=5",
-    "time": 1795547204724,
-    "score": 15,
-    "summary": "",
-    "source": "汽车·EV",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "数据中心的繁荣再次引发关于如何规划威斯康星州能源未来的争论 - WPR",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LcUVTdFJUaXlwd0xUaTVIaU1ha1JoX1ZTNWlDQjZSZl9lNlZKbVhfYzVLc3dCN2VqaEhjc1JGZmdMbF9rb0wwbHRuSzRVeHZtVWg3bUx3ZG90Y2VqbW12OFhLVlZ2YWxlTWxHM0VMUTJ0OG1pVDhkckpOeU4?oc=5",
-    "time": 1795547204724,
-    "score": 15,
-    "summary": "Data center boom revives debate over how to plan Wisconsin’s energy future WPR",
-    "source": "基建·能源",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "随着周一核弹反弹消退，Oklo 下跌 7%； NuScale 电力和能源燃料下跌 6% - 24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSVFSdXZhTHRDX21ld0FNRTBKVVNqd0JmTTVEZUFKeVQ2UDdTTkpFNzYzSnJkVmVoV1J2QUNNMFAyLU01SVNKQVFCN19ROG1VNjRQc3A2STdidkdjeTFBUlZYLURaWkRfSl95d3Y0WjdUM2xJWXJWejdUOWo1N1hTTnBIT1UyakNwTlVDblUtYVphcEwxakVfYUFuYzFheGxDNWNLVG1vNG4tVFpXbjNFU2VlVTBmbUs0RTlpLWwwamNpN1BkNEVJ?oc=5",
-    "time": 1795547204724,
-    "score": 15,
-    "summary": "Oklo Slides 7% as Monday's Nuclear Rebound Fades; NuScale Power and Energy Fuels...",
-    "source": "基建·能源",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "托克控制了智利价值 2.6 亿美元的铜金项目 - Mining.com",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNVJzSkRaLU01WFpnNzZ1MU02dHVvdThydm9ZNmdtX0hPSE1yWXhScERhZ3FRMzkzUkU1d1dRNXh3bnF3UmpWSUtDVzV3LWJwaFl4R0MtbXdOc3huUHBZZDF5bklYQ1MxZmlYeXBGZXlOcGlNOGN0Q1FlMGdzejFseHhfX1J3VEJFYVVaSjZCY2xBc3pkeEE?oc=5",
-    "time": 1795547204724,
-    "score": 15,
-    "summary": "Trafigura takes control of $260 million copper-gold project in Chile Mining.com",
-    "source": "基建·矿产",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "随着周一核弹反弹消退，Oklo 下跌 7%； NuScale 电力和能源燃料价格下跌 6% - 雅虎财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNclBXZlpKX2hUbE4wQWM2MHVUOFZQTzJFYjVHY2VZV25BalIzQk1XSWdUQ2FqQTNxME81VVRFTUptakVLWl9BLU9sRi01NDU5UG5TQldiMnZwdU5wOXkyelRWaGJnRUs3Y09ybFRZUjFrSVdXa1pPSXc4NVRKZ2ZZVC1BT3l2OUJPZGQtd1hn?oc=5",
-    "time": 1795547204724,
-    "score": 15,
-    "summary": "Oklo Slides 7% as Monday’s Nuclear Rebound Fades; NuScale Power and Energy Fuels...",
-    "source": "基建·能源",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "HEP-Ex-Bench：利用密封世界评估高能物理实验数据分析中的代理性能",
-    "url": "https://huggingface.co/papers/2611.28194",
-    "time": 1795547204724,
-    "score": 14,
-    "summary": "人们越来越多地探索代理系统来实现实验高能物理测量的自动化，但...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "马萨诸塞州将要求新数据中心使用清洁能源 - EnergyNow.com",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdHN0Y2Q2OUJ2TFNNVWNQZ05vZEMxOVdKaXQ5RjFteXVONGFLcFROSmZuQ1JrRTNRT0FIS19GTm9BaFphRnZRb0VTREpsbG9sUXJvZ29ZamFYVU1iX25PZ2lDSzltY3hWcHdNWW1Gb1lwdzMxMFJRdWRWdGVPT2lwbDFlZF9Db2ZyMi1Mc2llTlplcVVBYy0tQ21B?oc=5",
-    "time": 1795547204724,
-    "score": 11,
-    "summary": "Massachusetts Will Require New Data Centers to Use Clean Energy EnergyNow.com",
-    "source": "基建·能源",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "随着人工智能乐观情绪回归，铜价反弹，但需求和利率风险依然存在 - kalkine.ca",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDRuNnFHNDA4NWMwVFZkWE52WVNLOElfdWpSenZZMGMtUm5KdXN2X1BFVWM2QkJKNnE2VEtackRxZzhYRmhtd3lCVDhQX0MzZmdJOE5HeW55ZzhWb3dqTXo3MXg0S0xBWFVpbm9VNXFBNnhQalhkNU9kVVg1THFXbGEyZGVHdXpsbm9iOGFPMDkzQXpOV2g2TFZ4Nnh1ZlFtNmxIRURRWWZsakJp?oc=5",
-    "time": 1795547204724,
-    "score": 11,
-    "summary": "Copper Rebounds as AI Optimism Returns, but Demand and Rate Risks Remain kalkine...",
-    "source": "基建·矿产",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "为什么澳大利亚矿业股重新吸引投资者关注 - 澳大利亚股票",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FTjVqd2ZST2E1Zl8wamwyZzMtX1FxOFR3VXlaeC1SR25PWTA5Ty1VWGlUUUJzWGVPaTExMzQ4YzRHeEJYOFgtSXZZN01YM041cllVS1liQzNaZVhaT3hzd0NFNDh2enpBODhRaE1zdFB5SnFldF9aby1rRDU?oc=5",
-    "time": 1795547204724,
-    "score": 11,
-    "summary": "Why Australian Mining Stocks Are Attracting Renewed Investor Attention Stocks Do...",
-    "source": "基建·矿产",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Uber、Nuro、Lucid 无人驾驶测试：4 个湾区城市 - shattered.io",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUU5hQVhydWlvX1E3S3gwZWRaNXdJakVkQW1OeXdTbEZNMW5vbmJNZG1ldUhma1RncXVJaGh4MklpUFFQT1hiRjgyNDU1b2NTYTlFTVhZVjJIaklybVE5aVN6VWRFOUw3ZXpGMXJTb3l4SnNkOElvTTBqb21Bb3FGc3NyWjhhOWNN?oc=5",
-    "time": 1795547204724,
-    "score": 10,
-    "summary": "",
-    "source": "汽车·EV",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Uber 的机器人出租车将在湾区实现完全无人驾驶",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUEtmWDBCSnExQzB4RnBELTVZeFdrTDFSN1A5enBBanVSYjBJaTVzWE9naTdVV3lXeFpQVEJMRVJmMmxhb2ZxTmhCaFh0bXhhNTNvYWtmRTRMRWlQOHdOZ0dxMjhnR3BpNzRWdE1xdkpNZE1QektiQjZZTTh1SmthQzBkZGRoUWhSdUZaNVNTSmt0QUU?oc=5",
-    "time": 1795547204724,
-    "score": 10,
-    "summary": "",
-    "source": "汽车·EV",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "KernelShift：针对不断发展的硬件进行内核优化基准测试",
-    "url": "https://huggingface.co/papers/2611.29590",
-    "time": 1795547204724,
-    "score": 9,
-    "summary": "高效的人工智能计算依赖于随着时间的推移而发展的硬件，改变实现执行所需的策略......",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "KL 散度永远不会是负值，PyTorch 中除外",
-    "url": "https://arxiv.org/abs/2611.30835",
-    "time": 1795547204724,
-    "score": 8,
-    "summary": "52 points · 15 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "发行版.dev",
-    "url": "https://www.producthunt.com/products/distribution-dev",
-    "time": 1795547204724,
-    "score": 8,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "梁模型技术报告",
-    "url": "https://huggingface.co/papers/2611.26358",
-    "time": 1795547204724,
-    "score": 6,
-    "summary": "Beam 是一个稀疏专家混合 (MoE) 模型，具有 501.3B 总参数和 23.4B 活动参数，特别是...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "发现领先稀土金属生产的十大国家 - 投资新闻网",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkdoUU1YS1pFU2ZaRU0xRjE4empyMjQtaDdGa3QyYktMNGlxVC1EWUNESjRVX3NBVV9RZUlZaVo0VFBaRGJkTUNCd0FiRElLcFlGd3RNZWNEX2RBeHp5LV8zM3NhdjlESzhuS2RoZWhuNWZzeGNHcHRiZEU4bmVMUHlSamg4QS1SMnM5MmgzZjRxLVpfY21CZzRYNzM4eFZpR2gxcUdNLUNKNjRTck11Y3h4T2dSZ1dsajN0NzU3SUxVNWFa?oc=5",
-    "time": 1795547204724,
-    "score": 6,
-    "summary": "Discover the Top 10 Countries Leading Rare Earth Metal Production Investing News...",
-    "source": "基建·矿产",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "人工智能对计算的渴望可能会打破铀的繁荣-萧条循环 - BetaKit",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaElZYlZhTzdtbjBPR2ZJbzRONkpDMnpnV3lkdktzdDF0TFpqeEpTYWMxSWF6TWVKYWVXMUY1T0RpTVlkSWNFN0dRNjdMMU1IaGQ5MUhwOUJsZEVsS1FpTFYzM3JDV0VwSjNLUU5nYnFsOGp2Zk85dmJwWXE2YTQzaUUzMHN4MFE?oc=5",
-    "time": 1795547204724,
-    "score": 6,
-    "summary": "AI’s hunger for compute could break uranium’s boom-bust cycle BetaKit",
-    "source": "基建·能源",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "测量和教导语言模型智能体对延迟后果采取行动",
-    "url": "https://huggingface.co/papers/2611.28158",
-    "time": 1795547204724,
-    "score": 5,
-    "summary": "语言模型代理越来越多地被要求运行持续的多天操作，而不是完成孤立的单轮操作......",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "使用空闲计算来训练本地模型的引擎",
-    "url": "https://github.com/sous-labs/songe",
-    "time": 1795547204724,
-    "score": 5,
-    "summary": "95 points · 20 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "CCFinance：从网络档案中重建财经新闻样本",
-    "url": "https://huggingface.co/papers/2611.30737",
-    "time": 1795547204724,
-    "score": 5,
-    "summary": "专有新闻档案将故事分配给公司，因此复制金融研究通常需要访问...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "使用循环残差释放预训练 LLM 中循环的威力",
-    "url": "https://huggingface.co/papers/2611.31094",
-    "time": 1795547204724,
-    "score": 5,
-    "summary": "循环变压器迭代共享层块以增加计算量而无需添加参数，从而提供更强的...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Innata-0：具有模型代理协同设计的原生体现世界系统",
-    "url": "https://huggingface.co/papers/2611.30254",
-    "time": 1795547204724,
-    "score": 5,
-    "summary": "物理世界是开放的、动态的、部分可观察的。虽然基础模型具有先进的具体化...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "法学硕士在培训后记住自己的幻觉",
-    "url": "https://huggingface.co/papers/2611.26863",
-    "time": 1795547204724,
-    "score": 5,
-    "summary": "推理领域已经塑造了前沿模型的训练后配方，尽管它们是在……中训练和部署的。",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "通过互信息最大化进行自监督数据集蒸馏",
-    "url": "https://huggingface.co/papers/2611.31225",
-    "time": 1795547204724,
-    "score": 4,
-    "summary": "数据集蒸馏（DD）旨在将大型数据集压缩为小型合成数据集，该数据集对训练仍然有效...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "网络攻击活动损害了 22 个组织的 Check Point 服务器",
-    "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
-    "time": 1795547204724,
-    "score": 4,
-    "summary": "172 points · 57 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Weave (YC W25) 正在招聘 ML、AI、产品和设计工程师",
-    "url": "https://jobs.ashbyhq.com/weave-os",
-    "time": 1795547204724,
-    "score": 4,
-    "summary": "1 points · 0 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Lyris：具有持久 3D 内存的布局引导长视频生成",
-    "url": "https://huggingface.co/papers/2611.31239",
-    "time": 1795547204724,
-    "score": 4,
-    "summary": "从一张照片探索一个场景需要生成一个长的、由相机控制的演练，该演练延伸......",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "WorldLatent：用于世界感知和生成的统一 4D 潜在空间",
-    "url": "https://huggingface.co/papers/2611.31209",
-    "time": 1795547204724,
-    "score": 4,
-    "summary": "生成预训练（GPT）代表了自然语言处理的一个深刻的里程碑，作为基础......",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "潜在推理能否无迹可循地驱动 LLM 输出？",
-    "url": "https://huggingface.co/papers/2611.31015",
-    "time": 1795547204724,
-    "score": 4,
-    "summary": "法学硕士通常通过思维链（CoT）推理来解决复杂的任务，这也是监控...的主要工具。",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "单变压器潜伏扩散",
-    "url": "https://huggingface.co/papers/2611.29064",
-    "time": 1795547204724,
-    "score": 4,
-    "summary": "潜在生成模型通常依赖于三个独立的网络：一个对像素进行标记的编码器，一个...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "ApexID：多物种动物重新识别的分层学习",
-    "url": "https://huggingface.co/papers/2611.29723",
-    "time": 1795547204724,
-    "score": 4,
-    "summary": "动物重新识别 (Re-ID) 必须区分不同物种和捕获条件下的个体。我们介绍 ApexID...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "ToolSmith：多模式搜索代理的自动工具生成框架",
-    "url": "https://huggingface.co/papers/2611.31198",
-    "time": 1795547204724,
-    "score": 4,
-    "summary": "最近的多模式搜索代理使用推理、视觉和实时网络搜索来回答超出……的问题。",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "维克多密码",
-    "url": "https://www.producthunt.com/products/viktor",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "码头专业版",
-    "url": "http://hypercritical.co/2026/11/23/jetty-pro",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "150 points · 55 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "自动铅笔：喷雾瓶",
-    "url": "https://mechanical-pencil.com/products/spray-bottle",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "156 points · 34 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "柯达幻灯片标签",
-    "url": "https://www.producthunt.com/products/kodak-slidetag",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "2035年来得早",
-    "url": "https://fzakaria.com/2026/11/23/2035-came-early",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "841 points · 312 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "米斯顿",
-    "url": "https://www.producthunt.com/products/mystonie",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "每小时日志",
-    "url": "https://www.producthunt.com/products/hourly-journal",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Show HN：Mason – 一个轻量级的 Postgres 只读副本，基于列式存储构建",
-    "url": "https://masondata.ai/",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "33 points · 3 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "LLM 代理人为他们的母公司工作，而不是为您工作",
-    "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "722 points · 308 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "星盘",
-    "url": "https://www.producthunt.com/products/astrolabio",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "卡米洛·西特绘制了美丽城市的蓝图",
-    "url": "https://www.worksinprogress.news/p/how-to-make-a-lovable-city",
-    "time": 1795547204724,
-    "score": 3,
-    "summary": "79 points · 52 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
     "title": "卡尔曼",
     "url": "https://www.producthunt.com/products/cullman",
     "time": 1795547204724,
@@ -8994,6 +8247,753 @@
     "title": "让 Agent 别猜：一条禁止手写 SQL 的红线，撑起 23 万次可信取数",
     "url": "https://juejin.cn/post/7713184448233160744",
     "time": 1796127669977,
+    "score": 2,
+    "summary": "",
+    "source": "掘金·AI",
+    "region": "🇨🇳"
+  },
+  {
+    "title": "半导体崩盘：我会购买 3 只人工智能芯片股票，而不是英伟达 - 91配资",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUVjQktXa3Q1cUdkaklDX0ZBbGhPUnAwZFY5ay02VFpGOW9aRllJOHdHVVpsajBWMjFOZmlmWEx1dlJVS3VBaGMtWmhOWk5xN2NlOVAtVVJRMU1XSEtUNFVTc3hlTXROWVRFTU9aMDFiaUQyUnlrT0Vrakl0eEpYb0kxVUU0SXdnZWtzVWkwR1ZFc3ZBNjdOYVhFbVI5Z1l4b1JMNmtSdnU?oc=5",
+    "time": 1796217399094,
+    "score": 116,
+    "summary": "Semiconductor Crash: 3 AI Chip Stocks I'd Buy Instead of Nvidia The Motley Fool",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "尽管 Michael Burry 对 AI 芯片租赁价格下跌发出警告，但 NVIDIA 仍上涨 4%； AMD 上涨 3%，博通上涨 2% - 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSlpCTG5CVDJXRWFOTFZncU9XUVJXU0Nfb2pmV19ZbDY1QVZvbHV5LUhIYmV2NFp2UUpnd09ELW96bWI1cklOc0FpZnZpOU9aY2Z5M21jai1DUGtWLVVDVVBXZFUyUE5JVzl1d3AwWjZGQ3ZXa2pZRWVfMXdZbmpPbFNvRDJfWmFVYTRHVmpzbkpIM2J6OVVCcFBRR2dIZDVXRkdBc1l5V0FUUmpEdDEwNUlpdVFTVi1NNFo3R3VRUUczUzUtVTU5aXcxOTI4a3BzVHRUOGxRcUthSkR3aUtxSzhsb2FYZV9udlE?oc=5",
+    "time": 1796217399094,
+    "score": 116,
+    "summary": "NVIDIA Rises 4% Despite Michael Burry's Warning on Falling AI Chip Rental Prices...",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Waymo 在多年合作伙伴关系中为 Robotaxi 大脑采用 AMD 芯片 - 电动汽车",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSW5FRjFxLTREeGdlcnFYU0dpWVUzaC1jQ0w0V2VmbFNZdWxyOThGWTJEUG9XMm1RT1Y1SzlkMHd2V1JZa0pHN01tZ0MtT1B0eEpSeFJlVmpQRGVzRWZqdWptUWw2N2c3TGRlNk44enAxc0hOdmI4OVVGcEZuRmNILVhtUmd6OFZkOVUzanZFamtYaWlYRnJIQUNPZjVRcHhhNDk4?oc=5",
+    "time": 1796217399094,
+    "score": 31,
+    "summary": "",
+    "source": "汽车·EV",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "部署汽车力量：Waymo 为其机器人出租车大脑选择 AMD x86 芯片，而澳大利亚则抑制热情，在郊区和 CBD 的路边等待 - iTWire",
+    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONV9jdzNJU2puSDEyc0hzTnBaMlVzYlExS05OTlNqX2pMSVBCY1VKaDJZR3VqMkgzTVROTXFRR1VPSjVPbG1zaGY1OC1kUFFlUE9XRWFzY3NZUUFsWjUxeDRQXzRydnF6MkhmMWRzZnp2R2I1SHlIZ2E2RW5ZaEd1SkRIc0tPTTJzUHdUTTZKUkxHZDF3Ymc3VUQzZnRpRmFNX3JBMGE0R0dBRlBLTWZDYm5vWEZzd1I0cFdXa1Y3WUxiUVZ4TDlrdXNKd3V3dU9fX2dCNlpHYUNWU1Z4NlIyS1R3NVQweEtZajhvdTZYbWMtV2NNWUJxWVJsYjNodERVVFRFd1cxdEhnUWdXR2pER0cySmhON3FQNHhKZF95dWlFU3l6Um1wLTNB?oc=5",
+    "time": 1796217399094,
+    "score": 26,
+    "summary": "",
+    "source": "汽车·EV",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "特斯拉与 SpaceX 合并谈判势头强劲；冬季电动汽车性能赛 - 디지털투데 Been",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeGdfMDJZY0lLNlRMOENILVBNaWZaRTdtbWZHSGZBSElMN1hRS1doZ1FZbXJ5UGFoSEJ5U3RGNjZjdzRSYUdWSUJpbVlGd3VybklrREJEWWdvVldqdGZBUXVSaXotNVZVQ0lKRXljMEdLc056WkdKNklhdC1xLUVSdE1HeFVaYmUtSjBtLVZ5dFJfX0ktdHR0dURxcmlROGF3RlpqODM3WExYcFhJUmFrc1Nn?oc=5",
+    "time": 1796217399094,
+    "score": 26,
+    "summary": "",
+    "source": "汽车·EV",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Waymo 为其 Robotaxi 计算平台选择 AMD 嵌入式处理器 - Drive Tesla Canada",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MTk8yWlp2UEZTbEhBZE5iY2JRUHRiTmNaZlBFMGpIc0pWbDBkWm9ibURrX3h0NkhidmN4N1pzWG9RMTJLdkNWWGd4SU8yVFdxV0JGN2dvcVJpMnVoLXNqUExMWTJHa0tpbkg1bQ?oc=5",
+    "time": 1796217399094,
+    "score": 25,
+    "summary": "",
+    "source": "汽车·EV",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Tesla Robotaxi 车队数量达到 1,841 辆，领先 Waymo (TSLA) - GuruFocus",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR29JNUV6emE3ZlZsdUlMTE40eWpkamdQU19nSVhfSTd5dVZsZjc1bmhJc2QxWGkxYVd3aG44R2poUWw3dUZRRXZWbE9OZ1ZvMnJ1MnRYcm81bHNaSDlKbks4ZFc3VWVZakNBMWZMd1o1WHBBUTZHa1Bya29LeERfU3VYMU92dXBRLTBsUGpmQUlYYUtoY0M5WmNFZFNwRVJOVzdUb0d6aXU5T3VY?oc=5",
+    "time": 1796217399094,
+    "score": 20,
+    "summary": "",
+    "source": "汽车·EV",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Zoox、特斯拉、Waymo：迈阿密自动驾驶出租车指南 - 迈阿密新时报",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDNXUjlVaE1BRXp0RWc4VVVxNk1EY1RPeFJQSzlTYXJWSG5ZOXh2ZnFWWl9WYzRMNW1BM0pwRTlFakpaMl9aZmYzcElhWlhCS0ZaTmJvOFJ1TXRzdjZSZHNBbjZjSXpHYU5VSWFxU3N6MWN0SDhNWUgtT1NGemFDUTVUOVlXZjNkYTAwMGdDbW9EdHBoeklfaVNXTDM4emc?oc=5",
+    "time": 1796217399094,
+    "score": 16,
+    "summary": "",
+    "source": "汽车·EV",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "现代的 Robotaxi 服务现已完全无人驾驶：如何乘车 - InsideEVs",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcXpWcTRSbVEtd1U2cHdWbXhLVFBvZThoRzBpcWNWVmdPb2dETVRJWDNLSjFERUxsQmtjN1NGNTlyODh6T2Y5MDc0N095Zm50MlVHanE0NzlweGlXLTBvcnZIa3lnZXVQY2luSkpvWWZLWTBrNDZueWVMaTZ0WUFYOExRVTFFSmhWS1hN?oc=5",
+    "time": 1796217399094,
+    "score": 16,
+    "summary": "",
+    "source": "汽车·EV",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "观点：伊利诺伊州需要数据中心来实现其清洁能源目标 - Crain's Chicago Business",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPajRkT2I2VllDYy1sSGwyTWJSXy1QQnFfdTItdnhSVEtFRVN0cGhBX0pyU3hYTXRfMk9CbENhbXZrV3hwQmxIVUNlN0NlZTh5R2Rmb2hVX2xCOUo0TWNMeDBuVlV4YmRvbGpoSWljTnZOalZ0STZoU0FGVnR0Q0pqbWVIQ25Ec1FUQkRBS0hEMm16dzYyRGc?oc=5",
+    "time": 1796217399094,
+    "score": 16,
+    "summary": "Opinion: Illinois needs data centers to reach its clean energy goals Crain's Chi...",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "2027年科技论坛：随着AI芯片制造商寻求封装替代方案，台积电代工份额到2027年可能突破70% - digitaltimes",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDhGM0czT0lxZ2lBZFpLYThGS21uZFdFNXNHU3BOTUY5akhQUUpNYUozX0dPOEZlU2lNeDNGV293QWN5QUplZE04VHMtQkdBVlUzVHRLb25vV19wRjN1N1pGakZFVHlnSUZ6YTlyTk9ZN2Y4a1U4VHFrckEtUVpHMEE1ZDhSM1Y1dUVMeGtkM2dUZw?oc=5",
+    "time": 1796217399094,
+    "score": 16,
+    "summary": "Tech Forum 2027: TSMC's foundry share could top 70% in 2027 as AI chipmakers see...",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "核复兴：引领结构性增长和能源主权 - ETF 数据库",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWUhaamRucUhKa2tnNzk5YU5DZzY3V29nS01uWW9YVl9Ra25vZWFJSlVRZGkzU1A3ZkxzMk1QTHA0c3V4cGVKYTVwbm9wTnBTVElNM2FYWTF0cUVyR3U1akh4eUM2RVdmR2gydmNXOFFqem5ZXzlCWnRnbGJYWTdVUGE2SldTeGJmUUdzRjh4eHBiQjY4LUxLNw?oc=5",
+    "time": 1796217399094,
+    "score": 16,
+    "summary": "Nuclear Renaissance: Navigating Structural Growth & Energy Sovereignty ETF Datab...",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "AMD、英特尔和博通的股票周三怎么样？ - 本辛加",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0NMd1JCWFhMdkk4UmhNSkdEZFk2eE9ESHZMYS00VlhDdW1qMUlDS1N3dzF5b0JNU25DWWJzcTFUUU90dHp3cldZOWtSbi1EcVJTcXBGbnd5SllGZTQ4Wm9VOE9XZmJFU054WXB2cldvd0oxa2M1OFZ0WFJCQmE1cnBRSFR0VkFVODFjZUpTZzNlWGp5SjAwTkxNbEQ0cTFHd0V0aWRRVVZHcWpYcVQ5ZDZR?oc=5",
+    "time": 1796217399094,
+    "score": 15,
+    "summary": "What's Going On With AMD, Intel, and Broadcom Stocks Wednesday? Benzinga",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "特斯拉的电瓶车队正在快速增长，但顶级分析师表示，更多的无人驾驶汽车并不能保证更多的付费乘客：“是需求推动了收入和利润” - 雅虎财经",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ3UwOFNkOGV0N2t2VGtlbXZ1Uk1PaXdzWW5YUUdqbFR0cEh4TU9kYk5vX0FkVWE5OEJEejNaRm1VMnlqNlg2clJRekpNYzRIdVRLb1pIQ0VtajRPSjVFZUZqUWJoQTloc01YVXZ4S29UbXFPalZKY3JpYllOSkNUUTJrZDF6M1lpcWhlZWYxNnlrR3BlMjhEODVnZw?oc=5",
+    "time": 1796217399094,
+    "score": 15,
+    "summary": "",
+    "source": "汽车·EV",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Meta 资助七座天然气发电厂为最大的数据中心供电 - EnergyNow.com",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzcyeGI1Vjd2aExhV1VVZ01SaFl0QnpmcndvNGpZUkhkVkZVeVRHTGlvR2VEV0VLb2piemNQbHZ4c2ZDbV94Y0hoYlIyQlpUVkRHZjlHNWJ6eTY3OVQ2NUw3bFJwNzdiN3JCSU1XVU5oWG1GMnJBNGJ1NzluUFVjZ3RCTWhiTGtIS2NhZVUyc1c?oc=5",
+    "time": 1796217399094,
+    "score": 15,
+    "summary": "Meta Funds Seven Gas Plants to Power Biggest Data Center EnergyNow.com",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "PADO AI：首席执行官 Wannie Park 表示，数据中心的可靠性比脱碳更重要 - energynews.pro",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjctZWV5ejBlTTUyRkdvN0FJazZmemhXM19DdF9NVkZtNDFsdlVXdWdobzZ2SHFpemN3NUZyT2t5S2FEWWRETkZFcGpNWjN4QkpYUGdGS2V6Z1BBRl81TXRnbGJoS0phZjlva29CaURSY3I2eXlZTmNZWDQzNTRpNFh3b084ak1BdFlMYTNxS0lrTnM2bmVTX3JNRmlWRTNjRVZqenJtYkNxQ2c?oc=5",
+    "time": 1796217399094,
+    "score": 12,
+    "summary": "PADO AI: Reliability Outranks Decarbonization in Data Centers, Says CEO Wannie P...",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "随着人工智能股票回落，股票期货涨跌互现——MU、MRVL、NVDA、AMD 成为焦点 - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMXV1dHBfRTNLV1RCVFVtcktJUVdfTGs5UFo3OGpkdVJHcWdUR3FXTUp6OUhnbTRObVl4YVFMZ3VZVkJJeVZwMG9QZlVIU0tVR1ZETHJkSS1fNDZOMXlSWnRvMUQya1NFY0E1bU9jZjlrOXNUTEltSGpVcHdWa0l0YnJmd2hrb05zVXE1YUhDV1dEMmpTQ212ck9tNFoxeldMRW1UQTA3VjUyQW9YRnJSYjFpaHJaMXFVXzRZb21VZjEySnh2LXBlSFpOLUE?oc=5",
+    "time": 1796217399094,
+    "score": 11,
+    "summary": "Stock Futures Turn Mixed As AI Stocks Retreat — MU, MRVL, NVDA, AMD In Focus Tra...",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "新数据中心目前不属于俄克拉荷马州核提案的一部分 - 俄克拉荷马州",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVlDamMwU29SZlJmTVFFRlo1QVJzaldUZDNtbnV2MGd1SkRUdXMwekk3bzd3Uk9BLVZXdlJNR2FxZWRDNDlwT05kc2pzMlJubzFiOWNKMXhYc0ZKaVBIQnZJbE45MnNtUlZ2Vi1rdU85QVFpWllyT1Q2cUJTNFh1NDc2V1FpdFFHVEx6SXZueTZMdl9WbUVmaWs1Vm5UNkNIMUVlWjlKOFg0VU9fSVpsVnAzM3FwRkVmb2FacE9udW1vUkk4QTFyb0xlbw?oc=5",
+    "time": 1796217399094,
+    "score": 11,
+    "summary": "New data centers not currently part of Oklahoma nuclear proposal The Oklahoman",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "前端核燃料供应合作：将盟国相互依赖转化为战略优势 - 美国核学会 - ANS",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSEtnUG9VcTMzbnQ1cFoxOTVBUG1CLXRra1VxWlJYM1laYm9rQjlOWmFOUjl4YnJncGg0bHBrXzZuRHlMclNMZ2RWRmpfcUVCQUZoVHhlWURNR2I0UlZZeGlHdDQwRjk4OVpwY3VsQmdBVWJPeFhINUUwZ2RxVkFsOGJqRjBfU0RSRUJ6bFI4TnVvTk9ENkhwRkx5MTZ3dUtCVTA3S0RITXJRdjdOVlkwdHRORmN2RHVKY1BmMUxkdk10U00wemE5bzBQV0FiWkZU?oc=5",
+    "time": 1796217399094,
+    "score": 10,
+    "summary": "Front-end nuclear fuel supply cooperation: Turning allied interdependence into s...",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "台积电2nm瓶颈为三星打开大门，但良率是关键",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KWnlKWmx3M3dKd09JQVp2cDNpTzB1amUyTW0taXV2YlFxLVNtVk03T3BoU2labG14dDU0aVE0QXYwUk9LcDRIVmd0dlNlZ05LYjNtNERSUGxiY0VGTVJOVzh2T2ZNQ3U2TEh0RTVHWnRVMGNa0gF0QVVfeXFMTUpaeUpabHczd0p3T0lBWnZwM2lPMHVqZTJNbS1pdXZiUXEtU21WTTdPcGhTaVpsbXh0NTRpUTRBdjBST0twNEhWZ3R2U2VnTktiM200RFJQbGJjRUZNUk5XOHZPZk1DdTZMSHRFNUdadFUwY1o?oc=5",
+    "time": 1796217399094,
+    "score": 10,
+    "summary": "TSMC’s 2nm Bottleneck Opens Door for Samsung, but Yield Is Key IT조선",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "NRC 批准 GLE 的 1.8B 美元肯塔基浓缩设施计划，标志着近 15 年来首个国内铀工厂获得批准 - EnergyTech",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTmVGLXJKXzV2LTFlSC1hVmpFWkttTXFTN3JkZjdyTWlHZWFyU2hXME0wQ042eGNDZHVwVmpfaWFDNTBjXzZROXcxNXROLTFXLUNXWlJXaFVQTjBFRWE1ZmJiY19MbFhQaWdJOXd4VW1zY3pXQUxRWHRGNW90LVByZml6cUUtdVc4UFlwX2NCMnlhRUpUUmVnRi1RanNLb25pRU9zc3FhREk2YjhMTW1haHZIamVIblZscENUN0hKQkJ0eHZjMWNkWmhsck9rX3EtaTJGby1jNUtRSmlfOGVaMW5KZm5ubnhwVG9YOHQtVjJrTExqQ1VwYTBLaEFfMTlqM0lCd3F6UllrVU9aN0Jn?oc=5",
+    "time": 1796217399094,
+    "score": 10,
+    "summary": "NRC Greenlights GLE’s $1.8B Kentucky Enrichment Facility Plans, Marking First Do...",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "中国田湾七号核电站开始商业运营 - NucNet",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2lkUkY5cG50MTBnRFpfaGtSYUdoOU14NloxYlpJSUNDb3NFZXFKd2FRWTFYVWs5QWJkYUJyblFpdHlzWFI2a3RVRGJTNzlNUXE1Y2hjbENtRkFzSUVsSnlLQ3c2RFh0VkJqdmR5ZlVVRWJIcms4bXFWdDVPaE50Qld3Z3JXNGNtTU5zV2Nkamw0THJ4WU9HTG81d1NxQQ?oc=5",
+    "time": 1796217399094,
+    "score": 10,
+    "summary": "China’s Tianwan-7 Nuclear Plant Begins Commercial Operation NucNet",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "迈克尔·莱文的“柏拉图空间假说”旨在解释涌现行为",
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "time": 1796217399094,
+    "score": 9,
+    "summary": "225 points · 160 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "SCoPE：利用眼睛注视中的搜索和确认模式改进注视引导的医学图像分析",
+    "url": "https://huggingface.co/papers/2612.00189",
+    "time": 1796217399094,
+    "score": 9,
+    "summary": "基于图像的医学诊断涉及视觉注意力的不同阶段，包括探索性搜索潜在的...",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "当 99% 的代码由 AI 编写，Code Review 该怎么做？",
+    "url": "https://juejin.cn/post/7714193142933340198",
+    "time": 1796217399094,
+    "score": 8,
+    "summary": "",
+    "source": "掘金·AI",
+    "region": "🇨🇳"
+  },
+  {
+    "title": "人工智能热潮为中美矿产竞赛开辟新战线 - The Northern Miner",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmdoeFN4NWxFd0Z1aG9qV1B0c3FyQTFsX0ZCZG9SQTgxT3dyOWFFOUdHSE1JVHRBU0ZjOXM0QUpLbDBDQ3hCYV9nei1yT3AwbFhXenRObjBoM1RLNzFyNDdOejVqQmZXTWhuSkdTY0lfTC1wdkw4QnVXTFFwdFlZWkN1U2NsU19UbDNoYnJIMjZqaTg2MF9fbmdZVkU?oc=5",
+    "time": 1796217399094,
+    "score": 7,
+    "summary": "AI boom opens new front in US-China minerals race The Northern Miner",
+    "source": "基建·矿产",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "地平线余凯回应BIS新规 - 盖世汽车网",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHFkdXJjY1UtTENWZXprUldYcHIyX0JneUtPSnZsM1BRWWNrN0hheTlBRzlRUDNrM3lpLUlzRmhKdzhxcmJ0Mmc5eVA4ZE41SWtjRF9xOWxydEZKQUhNbzhkVXkyS0RoSVQyYk1BSnFacFZtY0xrWGo5cWU3Z3QwdHc0Smt6VDRkT3RzdVk5RFRmdFlua09YTWZWNlA1SVNfMndMYk1IMkh0Y05uQS1oTg?oc=5",
+    "time": 1796217399094,
+    "score": 7,
+    "summary": "Horizon Robotics' Yu Kai Responds to BIS New Rules Gasgoo",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "纳斯达克指数上涨 1.3%，人工智能股买盘兴趣回归 - 朝鲜日报",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY1dhMGJ1emtPeE9JSWlhNXB4SGxIUWF5SXE1dmpaNzNsQkFoQ3FWUFN2WE1hcm5mUW5ZY0Roem5RdGR5b0RBUE1falNnSnphcENZaGdfb0lNV25INWZhS0VoR3JyU3c2OWdwb09SeGlYdHNwUmdHbjlnRFdMVEUwLWtUYUt0ZDFfbVBRUkJ3?oc=5",
+    "time": 1796217399094,
+    "score": 6,
+    "summary": "Buying Interest Returns to AI Stocks as Nasdaq Rises 1.3% 조선일보",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "在关键时刻投资矿产 - 每日上行",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2NnMW82OFFUUTJwR2MwQ0Foa2ZEanI5TDVNRURHX2JZeGhaNDgySXFOaXAzM2hneVNnOC1aU0pPTEpFM0Z5NDZlWDdSQ1N1cFowWWxFZERHTXpLUlRpdV9qMkkxbHdGSDlpdWZRTFQ1VG5TXy14X2VjMWUwMldhSzhqWnBoLUQ2Rkd1UG9zejNVblFKV3BsdFBn?oc=5",
+    "time": 1796217399094,
+    "score": 6,
+    "summary": "Investing in Minerals at a Critical Time The Daily Upside",
+    "source": "基建·矿产",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "OpenEmbed：一系列具有开放数据、代码和权重的前沿多模态嵌入模型",
+    "url": "https://huggingface.co/papers/2612.02432",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "行业实验室仅通过专有 API（例如 Google、Amazon、ByteDance）或其他方式提供领先的多模式嵌入模型。",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "CellGemma – 旨在帮助加速新癌症疗法发现的模型",
+    "url": "https://deepmind.google/models/gemma/cellgemma/",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "257 points · 64 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "作为法官的扩散大型语言模型：准确性、延迟和偏差",
+    "url": "https://huggingface.co/papers/2611.36705",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "LLM 法官认为，评估其他语言模型输出的大型语言模型会遭受评估偏差，从而...",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "代码驱动的 AI 插图比图像模型中的图像更有用",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "295 points · 151 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "EnterpriseSim：交易健身房和人工智能代理可靠性基准",
+    "url": "https://huggingface.co/papers/2612.01881",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "大多数 AI 代理在单参与者设置中对代理进行基准测试。如果客服人员调用工具并关闭工单，则通过。普...",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "边缘 NPU 上的精确嵌入验证：测量和部署约束",
+    "url": "https://huggingface.co/papers/2611.37400",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "边缘设备上的离线检索增强生成（RAG）接收作为签名文本包和预先计算的知识......",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "使用通用预训练回归器的视觉上下文强化学习",
+    "url": "https://huggingface.co/papers/2612.01153",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "交互式视觉环境（例如游戏和具体控制）需要对高维视觉观察做出决策...",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "伊利诺伊州数据中心：21 个县的 235 个设施 - Electric Choice",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1veVJ4UmpkQXJ6R3VRZ3dvNTctc0xVRjg5RzVicDFndGEwOEpLb3lKM2pwMll2TGZkUU1tY2pXYkctd2x6Z0t1TDU5Tl84OTl3cExEMEJRdlZNdTcxU1lWR2xR?oc=5",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "Illinois Data Centers: 235 Facilities Across 21 Counties Electric Choice",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "LoopVGGT：免训练循环视觉几何变压器",
+    "url": "https://huggingface.co/papers/2611.38227",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "可以在不重新训练或微调的情况下改进预训练前馈模型的几何预测吗？我们投资...",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "新兴市场正受益于大宗商品周期 - 首席投资官",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNblBrQkw4ZmVfVzFlZWd2MjYwemtVZEJxdUt6R0FUX0xCc3drMFlYbzd6enFUSjJFbTlCZlc1SHJiYXN4NzdpQWY3S1A2TzdkSWpaaGNXelVZNzEtQ0R4R0tjNFJOV0F6c0cweFFTSzNhcGtIbEpSaW5HUXJiWFM3X3libFhvRnk5OFFHY0tn?oc=5",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "Emerging Markets Are Benefiting from the Commodity Cycle Chief Investment Office...",
+    "source": "基建·矿产",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "分配者如何看待新兴市场 - 首席投资官",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVndhaW1EVGdFa2lxTUlkV3JqdEltR2dHd0NFeFVyZTkzMFp2b1YyUGJCMjVZR1N2ODgxSWNqdndWYjhadW5mTXlhRDY5d1RYY2twVndyLVN0UnlqR25UbmdzdDF5OUxlbnFWQWdfWl9qVjVfNEdsZVZGd0VxTEd1M0Z1U0JvQQ?oc=5",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "How Allocators Can Think About Emerging Markets Chief Investment Officer",
+    "source": "基建·矿产",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Oklo Inc. (OKLO) 是否因 2027 年疲软而买入？ - 雅虎财经",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzdObnVqbl8ta0dza25iZG5XMnNKOG9MV2Y3QXhsTVJEMGRicV9RQjRGVjJvSjluV2E4bkZXbE9qbF9KVy1sTnJBWWhBQkZvalpYdllsVFVncVY4MlFWbkF5YTd0UWxuV0NIdm8xWFZMWGJtLUc1d29QekVWbG1rbEt6QWQ5R0pUUDNv?oc=5",
+    "time": 1796217399094,
+    "score": 5,
+    "summary": "Is Oklo Inc. (OKLO) a Buy on Weakness Heading Into 2027? Yahoo Finance",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "指导 VLM 应该看到的内容超越提示的限制",
+    "url": "https://huggingface.co/papers/2611.39630",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "模型不可避免地会从训练中产生偏差，这可能与测试时手头的任务不一致。现代的...",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "惨痛的教训吞噬了你的人工智能工厂",
+    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "52 points · 44 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Amazon Ergo：快速、经济高效的开放权重模型",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "1574 points · 622 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Autostep (YC P26) 正在招聘 – 人工智能/软件工程承包商",
+    "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "1 points · 0 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Diff4Diff：扩散变压器的差分激活量化",
+    "url": "https://huggingface.co/papers/2611.36272",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "扩散变压器需要重复的、计算密集型的去噪评估，激发低位权重和......",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "立体几何变压器",
+    "url": "https://huggingface.co/papers/2612.01501",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "我们推出 Stereo Geometry Transformer (SGT)，这是一种用于全分辨率立体匹配的大型变压器，具有强大的零s...",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "TerminalWorld Multimodal：代理终端使用可视化",
+    "url": "https://huggingface.co/papers/2612.00173",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "终端在计算机使用中发挥着核心作用，但现有的多模式研究在很大程度上忽视了它们。在...",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "紧急登记的指导政策",
+    "url": "https://huggingface.co/papers/2612.01958",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "视觉-语言-行动 (VLA) 策略需要丰富的操作技能，但部署可能需要在……中使用这些技能。",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "CoRest：具有几何引导的多视图图像恢复",
+    "url": "https://huggingface.co/papers/2612.02445",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "多视图图像集合通常包含同一场景的清晰观察和退化观察。恢复每个图像...",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "本地英雄.ai",
+    "url": "https://www.producthunt.com/products/localhero-ai",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Self-Context：针对长视野代理的基于图的上下文自我管理",
+    "url": "https://huggingface.co/papers/2612.01681",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "有效的上下文管理对于长视野代理至关重要，因为上下文是有限的资源，而上下文风...",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "EZCAM：具身摄影的数据、基准和政策",
+    "url": "https://huggingface.co/papers/2611.40699",
+    "time": 1796217399094,
+    "score": 4,
+    "summary": "摄影代表了全球最大的消费市场之一。然而，捕捉引人注目的照片长期以来......",
+    "source": "HuggingFace·论文",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "麦克中继",
+    "url": "https://www.producthunt.com/products/macrelay",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "陆地基地",
+    "url": "https://www.producthunt.com/products/landbase",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "小Go 0.45.0",
+    "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "214 points · 25 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "奥夫雷尔",
+    "url": "https://www.producthunt.com/products/offreel",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "代码 2026 的到来",
+    "url": "https://adventofcode.com/",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "584 points · 616 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "G工作",
+    "url": "https://www.producthunt.com/products/gptbots-ai",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "OpenMono：开源单色字体",
+    "url": "https://openmono.com/",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "242 points · 76 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "显示 HN：像维京人一样编码（Hávamál 编程语言）",
+    "url": "https://joisig.com/code-like-a-viking",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "16 points · 9 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "滚刀船员",
+    "url": "https://www.producthunt.com/products/hobcrew",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "在游戏玩家的帮助下发现了与炎症性肠病相关的细菌",
+    "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "305 points · 106 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "欣欣向荣",
+    "url": "https://www.producthunt.com/products/thrivea",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Ty 1.0：快速 Python 类型检查器和语言服务器",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "632 points · 143 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "辣椒为塞尔维亚这个村庄提供动力",
+    "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "82 points · 36 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "威洛斯2.0",
+    "url": "https://www.producthunt.com/products/wellows-3",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "查找您的 ISP 路由器的凭据",
+    "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "184 points · 75 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "准备何时",
+    "url": "https://www.producthunt.com/products/readywhen",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "密码末日",
+    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "669 points · 362 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "基诺德",
+    "url": "https://www.producthunt.com/products/keynod",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "建筑业",
+    "url": "https://www.producthunt.com/products/buildrship",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "我和 rust-anything：AI 时代，重写代码不再靠“信心“，而靠“证据“",
+    "url": "https://juejin.cn/post/7713510606993571875",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "",
+    "source": "掘金·AI",
+    "region": "🇨🇳"
+  },
+  {
+    "title": "亚马逊尔格",
+    "url": "https://www.producthunt.com/products/amazon-ergo",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "REA云",
+    "url": "https://www.producthunt.com/products/rea-cloud",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "产品云",
+    "url": "https://www.producthunt.com/products/better-stack",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "帕内拉",
+    "url": "https://www.producthunt.com/products/phanera",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "星期五",
+    "url": "https://www.producthunt.com/products/friday-work",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "滴水工作室",
+    "url": "https://www.producthunt.com/products/drippy-beta",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "依偎",
+    "url": "https://www.producthunt.com/products/snuggly",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "系留",
+    "url": "https://www.producthunt.com/products/tethered",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "瑞特马克",
+    "url": "https://www.producthunt.com/products/ritemark",
+    "time": 1796217399094,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "从一个 Skill 到决赛现场：我们用 TRAE 做了一款古籍阅读产品",
+    "url": "https://juejin.cn/post/7713731079908147227",
+    "time": 1796217399094,
     "score": 2,
     "summary": "",
     "source": "掘金·AI",
