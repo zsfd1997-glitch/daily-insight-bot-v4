@@ -1,374 +1,5 @@
 [
   {
-    "title": "考虑语言模型预训练中的种子噪声：从检查点传播到代理配方排名",
-    "url": "https://huggingface.co/papers/2612.30317",
-    "time": 1797851728608,
-    "score": 6,
-    "summary": "小规模语言模型预训练通常指导数十亿参数的配方和架构选择，但节省成本......",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "SelfLoop-RL：将循环语言模型中的准确性增益与代币节省分开",
-    "url": "https://huggingface.co/papers/2612.28220",
-    "time": 1797851728608,
-    "score": 6,
-    "summary": "较短的推理轨迹可以提高准确性并降低推理成本，但这些收益是否来自相同的问题？...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "权重空间编程能否取代 LLM 后期培训中的 GRPO？",
-    "url": "https://huggingface.co/papers/2612.25872",
-    "time": 1797851728608,
-    "score": 5,
-    "summary": "权重空间编程 (WSP) 最近获得了快速发展，使前沿 LLM 代理能够直接编辑模式……",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Epic Games 禁止人工智能模型训练其内容",
-    "url": "https://legal.epicgames.com/epicgames/tos/preview",
-    "time": 1797851728608,
-    "score": 5,
-    "summary": "26 points · 14 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "权重悄然掉落独家知识：语言模型合并中的保留和分配",
-    "url": "https://huggingface.co/papers/2612.30467",
-    "time": 1797851728608,
-    "score": 5,
-    "summary": "微调语言模型的权重平均是否真正结合了每个父母的专业知识，或者它是否...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "CoTWatch：激活预言机作为思想链监视器",
-    "url": "https://huggingface.co/papers/2612.30946",
-    "time": 1797851728608,
-    "score": 5,
-    "summary": "激活预言机 (AO) 是经过训练来回答有关模型激活的自然语言问题的模型。在这里，我们我...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "视频生成模型真的能学会推理吗？",
-    "url": "https://huggingface.co/papers/2612.19990",
-    "time": 1797851728608,
-    "score": 5,
-    "summary": "最近的研究表明，预训练的视频生成模型已经具有视觉推理潜力，并且可以应用后...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "ExecWorld：通过任务执行反馈从具体视频进行 Sim-Ready 世界建模",
-    "url": "https://huggingface.co/papers/2612.31059",
-    "time": 1797851728608,
-    "score": 5,
-    "summary": "多模态 LLM 代理为从具体操作视频构建模拟就绪世界提供了一个有前途的范例......",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "使用内部模型期间出现意外的目标漂移",
-    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-    "time": 1797851728608,
-    "score": 4,
-    "summary": "347 points · 353 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "学习自回归图像生成的空间金字塔视觉表示",
-    "url": "https://huggingface.co/papers/2612.30465",
-    "time": 1797851728608,
-    "score": 4,
-    "summary": "自回归图像生成依赖于两个耦合组件：视觉标记表示和标记分布模型...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "克隆雅达利世界：学习重量游戏",
-    "url": "https://huggingface.co/papers/2612.13841",
-    "time": 1797851728608,
-    "score": 4,
-    "summary": "世界模型能否在其权重内忠实地克隆 Atari 游戏以取代原始模拟器？这样的克隆人...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "ActionMeshV2：用于长 4D 生成的自监督 3D 形状分解",
-    "url": "https://huggingface.co/papers/2612.29558",
-    "time": 1797851728608,
-    "score": 4,
-    "summary": "对 3D 资源进行动画处理应该改变它的移动方式，而不是它的内容。然而，最近的前馈视频转 4D 方法要么...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "WorldMirror 3：具有几何感知稀疏注意力的可扩展前馈 3D 重建",
-    "url": "https://huggingface.co/papers/2612.30758",
-    "time": 1797851728608,
-    "score": 4,
-    "summary": "诸如 VGGT 之类的前馈重建模型在中小型场景中表现良好，但精度有所下降。",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Native-RUA：超越行动政策学习使用机器人",
-    "url": "https://huggingface.co/papers/2612.28879",
-    "time": 1797851728608,
-    "score": 4,
-    "summary": "机器人操纵需要精确的运动以及在场景变化或运动失败时修改计划的能力。维...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "记住仍然保留的内容：部署版本化内存以支持广告商",
-    "url": "https://huggingface.co/papers/2612.30884",
-    "time": 1797851728608,
-    "score": 4,
-    "summary": "广告商有时会通过他们不再使用的帐户来引用广告活动。我们的支持助理需要旧帐户......",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Delta3R：用于流式 3D 重建的 Delta 内存",
-    "url": "https://huggingface.co/papers/2612.31363",
-    "time": 1797851728608,
-    "score": 4,
-    "summary": "流式 3D 重建可从视频流中在线恢复相机姿势和场景几何形状。其核心挑战是...",
-    "source": "HuggingFace·论文",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "湖浏览器",
-    "url": "https://www.producthunt.com/products/lake-browser",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "形式方法剧场",
-    "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "130 points · 41 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "开放瓦卡",
-    "url": "https://www.producthunt.com/products/openwaka",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "神圣的",
-    "url": "https://www.producthunt.com/products/boski",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "采取采取采取",
-    "url": "https://www.producthunt.com/products/take-take-take",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "我花了 13 年时间构建了 Excel VBA 的继任者",
-    "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "130 points · 42 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "变距MCP",
-    "url": "https://www.producthunt.com/products/pitch",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Yubikey-Agent，现在具有后量子 SSH 密钥",
-    "url": "https://words.filippo.io/yubikey-agent-pqc/",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "84 points · 23 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "羊毛",
-    "url": "https://www.producthunt.com/products/lomra",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "幻觉引用的兴衰",
-    "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "81 points · 13 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "埃利克斯",
-    "url": "https://www.producthunt.com/products/elyx-2",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Rocq4All：经过认证的 Lean 和 Rocq 内核",
-    "url": "https://galilei.com/research/who-specs-the-provers/",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "45 points · 17 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "langchain-ai/langchain: 代理工程平台。",
-    "url": "https://github.com/langchain-ai/langchain",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "⭐151.0k stars · Python",
-    "source": "GitHub·AI",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "这是怎么回事",
-    "url": "https://www.producthunt.com/products/whatsup",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "麻省理工学院 IAP 2027",
-    "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "54 points · 8 comments",
-    "source": "HackerNews",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "苏诺旋转",
-    "url": "https://www.producthunt.com/products/suno",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "A1152 鼠标性能",
-    "url": "https://www.producthunt.com/products/a1152-mouse-performance",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "描述扩展帧和擦除",
-    "url": "https://www.producthunt.com/products/descript",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "添加到 Chrome 表格",
-    "url": "https://www.producthunt.com/products/add-to-sheets",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "Screpy 的 SEO MCP",
-    "url": "https://www.producthunt.com/products/screpy",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "天博机器人",
-    "url": "https://www.producthunt.com/products/tembo-bots",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "岬",
-    "url": "https://www.producthunt.com/products/cape-2",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "代理网",
-    "url": "https://www.producthunt.com/products/agentweb-3",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "CodeRabbit 安全",
-    "url": "https://www.producthunt.com/products/coderabbit",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
-    "title": "WHO",
-    "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
-    "time": 1797851728608,
-    "score": 3,
-    "summary": "讨论 |关联",
-    "source": "ProductHunt",
-    "region": "🇺🇸"
-  },
-  {
     "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
     "url": "https://juejin.cn/post/7720476973432733736",
     "time": 1797851728608,
@@ -8998,5 +8629,374 @@
     "summary": "",
     "source": "掘金·AI",
     "region": "🇨🇳"
+  },
+  {
+    "title": "台湾半导体 (TSMC) 为 Nvidia、AMD、Apple 和 Broadcom 生产芯片。这就是为什么这是一个超级大国。 - 杂七杂八的傻瓜",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWjFjcGljTEQxR2VrV0xaakdRZG5xaVd3V2dpNUtYZEpGZF9yWHZvRmdDR1RIdm1zWjluR1p1aDBHWnowRDBjcFRZSXZYdnFFSUtWT0xXVzNmUGd6MVcxOTEyQWNJWU93b3NMVDV2WF9vWnJmN24zdlpiaGgtVE45Sm83Mno5LVZSM0RqQjc3QmwzU3daV21FeGRqemloeWprQ01kWXlqQjFHOFUwQkU0aF9waUkzZWpkU255ZWJwRmNPaG01dTZvYzk2bGZHTFdnZGNQd0FQUW04NzZJQlE?oc=5",
+    "time": 1798368288968,
+    "score": 126,
+    "summary": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. He...",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "台积电持有 75% 晶圆代工股份：英伟达、AMD、苹果依赖 - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2JLaHlBNEdjVnctdTFlYW9uVXdpdGhnS0loa0pha2haUkJXcm5BZW1icVNHYURRUFB1ZXUzWTBNV2doTjhUSGVSOUxQYmk2MFJQbGVPTWhqaXBySlBrSzYzZVZ4TnJpVm9FeEwyVXl5VndlYW9OLUloVDI1TXpwZHFXekFyRjgxRG9VUkE5blhJOGM?oc=5",
+    "time": 1798368288968,
+    "score": 115,
+    "summary": "TSMC Holds 75% of Foundry: Nvidia, AMD, Apple Rely shattered.io",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "英伟达和美光股票：2027 年盈利增长 70% 以上？ - 澳大利亚股票",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNa0lQZi1IRGJTckg2c0JoMUNKZmlsQm42N3p6NndwMkFQV0RxVUVwOHppdXh0Qm81N1hRUW5mTzQtREZrYUhZQVJhXzljVEw1T1ZyT2hxMHd4RjB1b1hqUTJNUlJ6MFdfak5na1FwS1JBbW1CWnhLZ3Z4SGl2dw?oc=5",
+    "time": 1798368288968,
+    "score": 105,
+    "summary": "Nvidia and Micron Stocks: 70%+ Earnings Growth in 2027? Stocks Down Under",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "单点故障：为什么台积电是人工智能革命的瓶颈 - Creative Loafing Charlotte",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EZzNhMTFFZnl0ZC1mLV94MU12Y3JfQVhfVW9PZlNka2dWc2ZPNHhKLWVsMG9sakJaN3Ffdl9LeE9ienhHMFRIQUV4YU1CQ3FQcDFOaFh6UzJWQy1lVzN6UnhBeDV0LTRQcUFCRk9R?oc=5",
+    "time": 1798368288968,
+    "score": 16,
+    "summary": "The Single Point of Failure: Why TSMC Is the Bottleneck of the AI Revolution Cre...",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "特斯拉在迈阿密 16 天后终止 5 美元网约车服务 - 电动汽车",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnZ5ZE9Dd2VrMGFZaENIa05xU3ZIMWIzQzBBeG9VbWYzYzRyQkpCRk9WZUw3aUU3MFRBdXBBb1FnRWpwOGZ0MnhYVU53NzM1YUl5czNXenpqeHVtTHRzSnBKZ29tT2ZKMjVySF9wX2E0YnZJZHNJZHJSSkk5YVhvSjkzZkZwLW1MN1BjWFNkSQ?oc=5",
+    "time": 1798368288968,
+    "score": 15,
+    "summary": "",
+    "source": "汽车·EV",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Rivian 收购合成数据初创公司以增强其自主野心 - InsideEVs",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWEYzandNbVRheE9BbV9Oazl4RFN3QkRWU0lfU0R3cEo1dHhJWDhNUUVpazRZTUZLOENKMnJNVmpHendGUjN1QkVHZUV5cXR5VTJ2QmtmU3BfZERwcXd3Q1FJYWM4WVctRGhXNmxoeEZ1dHVLOVF4RmgzXzc0ZGM2UkstOUJSUWlZOF84eENITDA?oc=5",
+    "time": 1798368288968,
+    "score": 15,
+    "summary": "",
+    "source": "汽车·EV",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "time": 1798368288968,
+    "score": 15,
+    "summary": "51 points · 22 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "观点：暂停数据中心将损害新罕布什尔州的能源未来 - Concord Monitor",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUldRMWx2eEpjVVVDOVhlTmJNa0dJVDFZMHRvM3lnM1BhU29xR3pDVFFPMi1sQmtFVGtsVWtyOG5fSWgtbGVINXl2clk0VjU2WkJfOU9PbzdTWnRjRnNDclNlR2RtaEdsUHNKZ0Jtd3FISDdRcXcxZVBWWlkzdFFxa2ItSHlCRHBDb0J4UFM2Qmhfd21meWxJdjBVazlYU0RReXFFZzNPbmRtdmU5RkE?oc=5",
+    "time": 1798368288968,
+    "score": 15,
+    "summary": "Opinion: A data center moratorium would undermine NH’s energy future Concord Mon...",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "显示 HN：OpenSurgery – 在浏览器中练习手术",
+    "url": "https://www.opensurgery.com",
+    "time": 1798368288968,
+    "score": 13,
+    "summary": "8 points · 0 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "中国威胁对美国人工智能芯片出口法案进行报复",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
+    "time": 1798368288968,
+    "score": 12,
+    "summary": "China threatens retaliation over US AI chip export bill NewsNation",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "美国瞄准中国人工智能芯片准入，北京警告供应链中断 - 福布斯中东",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORVpBQ3RrVGtFSmoyaXdTT3lzQ1hXd0poZlEtY3hrY3gyU0g5anNrU3JLQnZVLVFGT1NGX1M2Ym1UNUJUaFZkUWN0bHlSd2ROZjFGSGZJSDIxTUx1NC1nLXdxSG90T3BkMVB3NFQtQ0c4QzRjMHkzTkdYMi10MlNrOWxLbS1tUHJuYkNrV2UwV0I1R2xrSFpuTXI3YkJpblgzRGxjdmtESzZVLVYybVRUay0taHBqRzNZVHl5Yw?oc=5",
+    "time": 1798368288968,
+    "score": 11,
+    "summary": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access Fo...",
+    "source": "基建·芯片",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "中国研究人员估计，内蒙古鄂尔多斯沙漠蕴藏着超过3300万吨铀。中国正在建造11座新核反应堆 - Futura, le media qui explore le monde",
+    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPckZKYUZ5YWNablhWMXhiLTVWTjF0bnZ2S3N2X2JHTHNpQ1AtamZlUDd6NE45Nl9TR3drTXRrMFU4VXJzNWZiVDg0RW9PVTVwWV82U0lUTmk3aXVBX2tnRnJ2cnZpeE5WWWpad3RQYjVEMm5XNnZpWmJ1MldraGxFTmxRc2tkVUp4Q0lGV3pLWW13bkxOeDFZekp2aUw2SGRpLWxMN1NFT3g2TklYZHZtbVVkaUFidXg3T3hGTVdteGo3cGNHWGdpSk5sZ0JkTFVPcEdPcHZUanQ2OGt2ZTFVQk9HaE05MVV5cGRjV1h5elFUcWxPMzQtenNnVjFMRThnbXc4THYzQkg0dnE1UXhPaVkyS3cxNU9lMTk4MFFMdTA3UQ?oc=5",
+    "time": 1798368288968,
+    "score": 11,
+    "summary": "Chinese researchers estimate that the Ordos Desert in Inner Mongolia holds more ...",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "sansan0/TrendRadar: ⭐AI驱动的舆情趋势监测，多平台聚合、RSS、网络搜索、MCP & sm",
+    "url": "https://github.com/sansan0/TrendRadar",
+    "time": 1798368288968,
+    "score": 10,
+    "summary": "⭐64.8k stars · TypeScript",
+    "source": "GitHub·AI",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "🧭 亚马逊的 1,872MW 核协议、Khazna 的 ~$1.3B 贷款、Trane 的 $6.75B 购买 - 全球数据中心中心",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15RDk1NEprem5SQ2ExSGc5RC0xNTE4dm5RT0REUktFMWUzNzV1OTVfQXJnSVFLNUhPMWRWSDRDbWlld0pkZWdUaGtlUDEyUjNEM20tM28wUzYxRlZJRzc2M3h4SkxlVmd6TERab252ZWFQWUMyOGc3d2NOWDhqQQ?oc=5",
+    "time": 1798368288968,
+    "score": 10,
+    "summary": "🧭 Amazon's 1,872MW Nuclear Deal, Khazna's ~$1.3B Loans, Trane's $6.75B Buy Glob...",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "“核电站等工程设计实力...拓展海外工程业务” - 매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5ZjNDNTk2ektEX3Q5ZjRoem54NFV2Q0V1bS1RXzhiMDl2MTZFVnBlWkE1VzhvcElBZ2NZR1ZUOFd4dWJOZ2Y3Um1iemluam1IRV9j?oc=5",
+    "time": 1798368288968,
+    "score": 10,
+    "summary": "“Strength in Designing Projects Such as Nuclear Plants ... Expansion of Overseas...",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "韩国开始设计核潜艇，并与美国就该舰所需的燃料进行谈判 - Informat.ro",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjFkWkpRazh6bEt0UkxXLTFZdnRBZ0thVExXMEc5bzM4ZF9KMWRJYzIyVTZCbkE0c3JQVXRLdWZBQ3dEVUxSNndreHdVaWJSZWZNVldHLTJNQ3UzUDNFanp3dFhiSlI2SmFIYTNfQ2cybnZ1cnVWVE5kcjV3T3FDRTV6aHYxa2hwS01yMVYxd2RnTGtQZk1TVnlxb284dG8?oc=5",
+    "time": 1798368288968,
+    "score": 10,
+    "summary": "South Korea begins designing a nuclear submarine and negotiates with the US for ...",
+    "source": "基建·能源",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "逆向API工程师",
+    "url": "https://www.producthunt.com/products/reverse-api-engineer",
+    "time": 1798368288968,
+    "score": 8,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "元审查确定哪些有效、哪些无效，以减少犯罪和暴力",
+    "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "time": 1798368288968,
+    "score": 8,
+    "summary": "103 points · 123 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "1991 年 4 月左右重温 Windows NT",
+    "url": "https://www.pcjs.org/blog/2026/12/21/",
+    "time": 1798368288968,
+    "score": 8,
+    "summary": "65 points · 13 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "ElevenLabs 语音设计 v4",
+    "url": "https://www.producthunt.com/products/elevenlabs-academy",
+    "time": 1798368288968,
+    "score": 8,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作”",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "time": 1798368288968,
+    "score": 4,
+    "summary": "73 points · 26 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "血液浏览器",
+    "url": "https://www.producthunt.com/products/blood-browser",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "KineForge沃克",
+    "url": "https://www.producthunt.com/products/kineforge-walker",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Dav1d 1.6.0 协和式飞机",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "129 points · 20 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "用不重叠的程序花卉图案填充任意形状",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "332 points · 24 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Whatthefuck.in",
+    "url": "https://www.producthunt.com/products/whatthefuck-in",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "HN塔",
+    "url": "https://www.producthunt.com/products/tower-of-hn",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Stryker – 什么是突变测试？",
+    "url": "https://stryker-mutator.io/docs/",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "50 points · 24 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "你不能强迫人们解决问题：科林·珀西瓦尔访谈",
+    "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "63 points · 20 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "T3 代码 v0.1.18",
+    "url": "https://www.producthunt.com/products/t3-code",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Dither 是一种用于创意编码的编程语言",
+    "url": "https://dither-lang.netlify.app/",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "98 points · 18 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "学习循环实验室",
+    "url": "https://www.producthunt.com/products/learning-loop-lab",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "5 points · 0 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "WorldFlow – 表示空间中的大规模文本到视频生成",
+    "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "74 points · 6 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Hy4.1-闪存",
+    "url": "https://www.producthunt.com/products/hunyuan-a13b",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "SHRINCS 签名方案的实验性 Rust 验证器",
+    "url": "https://github.com/yuvadm/shrincs",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "15 points · 1 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "Canva梦想实验室",
+    "url": "https://www.producthunt.com/products/canva",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "“我制造了一个像人眼一样工作的相机镜头”[视频]",
+    "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "17 points · 0 comments",
+    "source": "HackerNews",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "穿越：远程桌面",
+    "url": "https://www.producthunt.com/products/traversal-remote-desktop",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
+  },
+  {
+    "title": "基于 OpenViking 搭建的 AI 同事都可以做什么？",
+    "url": "https://juejin.cn/post/7722687608858116134",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "",
+    "source": "掘金·AI",
+    "region": "🇨🇳"
+  },
+  {
+    "title": "2026 年产品搜寻活动结束",
+    "url": "https://www.producthunt.com/products/product-hunt-wrapped-2025",
+    "time": 1798368288968,
+    "score": 3,
+    "summary": "讨论 |关联",
+    "source": "ProductHunt",
+    "region": "🇺🇸"
   }
 ]
